@@ -1,5 +1,5 @@
 [project]
-name = "ffmpeg-mcp-lite"
+name = "iflow-mcp_kevinwatt-ffmpeg-mcp-lite"
 version = "0.2.1"
 description = "MCP server providing video and audio processing capabilities through FFmpeg"
 readme = "README.md"
